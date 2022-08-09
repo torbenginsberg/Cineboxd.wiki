@@ -64,11 +64,28 @@
         authorId: 1,
         rating: 5.0,
         body: 'this is the greatest movie on planet earth.',
-        like: `true`,
-        rewatch: `true`,
-        contains_spoilers: `false`
+        like: true,
+        rewatch: true,
+        contains_spoilers: false
+      }
+    },
+    lists: {
+      2: {
+        id: 2,
+        title: 'Movies I've Seen 10+ Times',
+        description: 'The films that I can revisit over and over again',
+        listFilmIds: [5, 7]
       }
     }
-  }
+  },
+  ui: {
+    loading: true/false,
+    modal: true/false
+  },
+  errors: {
+    login: ["Oops! Try again"],
+    reviewForm: ["Review body cannot be blank"]
+  },
+  session: { currentUserId: 1 }
 }
 ```
