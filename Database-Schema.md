@@ -97,3 +97,17 @@
 * index on `value`
 * `belongs_to user`
 * `belongs_to film`
+
+## `logs`
+
+| **column name** | **data type** | **details**                    |
+|-----------------|---------------|--------------------------------|
+| `id`            | integer       | not null, primary key          |
+| `user_id`       | integer       | not null, indexed, foreign key |
+| `film_id`       | integer       | not null, indexed, foreign key |
+| `created_at`    | datetime      | not null                       |
+| `updated_at`    | datetime      | not null                       |
+
+* index on `[:user_id, :film_id], unique: true`
+* `belongs_to liker`
+* `belongs_to film`
