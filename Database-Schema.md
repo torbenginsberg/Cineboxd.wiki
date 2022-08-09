@@ -1,4 +1,4 @@
-# `films`
+## `films`
 | **column name**   | **data type** | **details**                    |
 |-------------------|---------------|--------------------------------|
 | `id`              | integer       | not null, primary key          |
@@ -22,7 +22,7 @@
 * `has_many reviews`
 * `has_many logs`
 
-# `users`
+## `users`
 | **column name**   | **data type** | **details**               |
 |-------------------|---------------|---------------------------|
 | `id`              | integer       | not null, primary key     |
