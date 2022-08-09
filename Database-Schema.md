@@ -34,11 +34,35 @@
 | `updated_at`      | datetime      | not null                  |
 
 * index on `username`, unique: true
-index on `email`, unique: true
-index on `session_token`, unique: true
-`has_many logged_films`
-`has_many watchlist_films`
-`has_many likes`
-`has_many reviews`
-`has_many ratings`
+* index on `email`, unique: true
+* index on `session_token`, unique: true
+* `has_many logged_films`
+* `has_many watchlist_films`
+* `has_many likes`
+* `has_many reviews`
+* `has_many ratings`
 
+## `reviews`
+
+| **column name**     | **data type** | **details**                    |
+|---------------------|---------------|--------------------------------|
+| `id`                | integer       | not null, primary key          |
+| `user_id`           | integer       | not null, indexed, foreign key |
+| `film_id`           | integer       | not null, indexed, foreign key |
+| `date_watched`      | date          | indexed                        |
+| `body`              | text          | indexed                        |
+| `rating`            | integer       | indexed                        |
+| `like`              | boolean       | indexed                        |
+| `rewatch`           | boolean       | indexed                        |
+| `contains_spoilers` | boolean       | indexed                        |
+
+* index on `user_id`
+* index on `film_id`
+* index on `date_watched`
+* index on `body`
+* index on `rating`
+* index on `like`
+* index on `rewatch`
+* index on `contains_spoilers`
+* `belongs_to author`
+* `belongs_to film`
