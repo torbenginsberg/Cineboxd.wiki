@@ -4,7 +4,7 @@
     users: {
       1: {
         id: 1,
-        username: 'lt_aldo_raine`,
+        username: 'lt_aldo_raine',
         loggedFilms: [1, 4, 9, 12, 16],
         reviewIds: [1, 5, 6],
         listIds: [1, 2, 3],
@@ -14,7 +14,7 @@
       },
       2: {
         id: 2,
-        username: 'DonCorleone`,
+        username: 'DonCorleone',
         loggedFilms: [2, 3, 8, 13, 17, 18],
         reviewIds: [2, 3, 4],
         listIds: [4, 8, 9],
@@ -24,8 +24,8 @@
       },
       3: {
         id: 3,
-        username: 'JackSparrow`,
-        loggeFilms: [5, 7],
+        username: 'JackSparrow',
+        loggedFilms: [5, 7],
         reviewIds: [],
         listIds: [10],
         likedFilms: [5],
