@@ -63,7 +63,10 @@
         filmId: 5,
         authorId: 1,
         rating: 5.0,
-        body: 'this is the greatest movie on planet earth.'
+        body: 'this is the greatest movie on planet earth.',
+        like: `true`,
+        rewatch: `true`,
+        contains_spoilers: `false`
       }
     }
   }
