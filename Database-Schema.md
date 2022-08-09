@@ -41,6 +41,7 @@
 * `has_many likes`
 * `has_many reviews`
 * `has_many ratings`
+* `has_many lists`
 
 ## `reviews`
 
