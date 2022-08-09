@@ -94,5 +94,5 @@
 
 * index on `[:user_id, :film_id], unique: true`
 * index on `value`
-* `belongs_to liker`
+* `belongs_to user`
 * `belongs_to film`
