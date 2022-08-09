@@ -111,3 +111,17 @@
 * index on `[:user_id, :film_id], unique: true`
 * `belongs_to liker`
 * `belongs_to film`
+
+## `lists`
+
+| **column name** | **data type** | **details**           |
+|-----------------|---------------|-----------------------|
+| `id`            | integer       | not null, primary key |
+| `title`         | text          | not null, indexed     |
+| `description`   | text          | not null              |
+| `created_at`    | datetime      | not null              |
+| `updated_at`    | datetime      | not null              |
+
+* index `[:title, :user_id], unique: true`
+* index `user_id`
+* `belongs_to user`
