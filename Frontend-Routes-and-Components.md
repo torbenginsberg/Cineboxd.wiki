@@ -1,2 +1,40 @@
 * `/`
   * `Splash`
+* `login`
+  * `SessionForm`
+* `signup`
+  * `SessionForm`
+* `users/:userId`
+  * `ProfileComponent`
+* `/reviews/:reviewId`
+  * `ReviewComponent`
+* `/activity`
+  * `ReviewIndex`
+    * `ReviewIndexItem`
+    * `ReviewIndexItemComponent`
+  * `FilmIndex`
+    * `FilmIndexItem`
+    * `FilmIndexItemComponent`
+  * `ListIndex`
+    * `ListIndexItem`
+    * `ListIndexItemComponent`
+* `/films/:filmId`
+  * `FilmComponent`
+  * `ReviewIndex`
+    * `ReviewIndexItem`
+    * `ReviewIndexItemComponent`
+  * `AddRatingForm`
+* `/films`
+  * `FilmIndexItem`
+  * `FilmIndexItemComponent`
+* `/lists`
+    * `ListIndex`
+      * `ListIndexItem`
+      * `ListIndexItemComponent`
+* `/lists/:listId`
+    * `ListComponent`
+    * `FilmIndex`
+      * `FilmIndexItem`
+    * `AddFilmForm`
+
+
