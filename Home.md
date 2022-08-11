@@ -1,5 +1,7 @@
 Welcome to the Cineboxd wiki!
 
+* Live link: _placeholder_
+
 # Cineboxd Design Documents
 
 * [MVP List](https://github.com/torbenginsberg/Cineboxd/wiki/MVP-List)
