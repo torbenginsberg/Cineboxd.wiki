@@ -7,7 +7,7 @@
 | `length`          | string        | not null                       |
 | `director_id`     | integer       | not null, indexed, foreign key |
 | `actor_id`        | integer       | not null, indexed, foreign key |
-| `summary`         | text          | not null                       |
+| `summary`         | string        | not null                       |
 | `genre`           | string        | not null, indexed              |
 | `avg_rating`      | integer       | not null                       |
 
@@ -114,8 +114,8 @@
 | **column name** | **data type** | **details**           |
 |-----------------|---------------|-----------------------|
 | `id`            | integer       | not null, primary key |
-| `title`         | text          | not null, indexed     |
-| `description`   | text          | not null              |
+| `title`         | string        | not null, indexed     |
+| `description`   | string        | not null              |
 | `created_at`    | datetime      | not null              |
 | `updated_at`    | datetime      | not null              |
 
