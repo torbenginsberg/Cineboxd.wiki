@@ -61,7 +61,7 @@
       2: {
         id: 2,
         filmId: 5,
-        authorId: 1,
+        userId: 1,
         rating: 5.0,
         body: 'this is the greatest movie on planet earth.',
         like: true,
