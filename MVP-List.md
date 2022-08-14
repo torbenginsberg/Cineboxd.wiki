@@ -16,6 +16,7 @@
 * Logged in users can like a film
 * Logged in users can rate a film out of 5 stars, by half star
 * Logged in users can write a review for a film
+* Logged in users can also un-log films, un-like films, and remove films from lists.
 
 **5. Profile page/dashboard (08/22/2022, 3 days)**
 * Can see user's stats (total films watched, films this year, followers, following)
