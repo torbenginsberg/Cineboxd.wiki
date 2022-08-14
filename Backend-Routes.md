@@ -12,34 +12,34 @@
 
 ### `films`
 * `GET /api/films` - returns relevant films (filtered by `data`/`params`)
-* `GET /api/films/:filmId` - returns film
+* `GET /api/films/:film_id` - returns film
 
 ### `reviews`
 * `GET /api/logs` - returns relevant reviews (filtered by `data`/`params`)
-* `GET /api/reviews/:reviewId` - returns review
+* `GET /api/reviews/:review_id` - returns review
 * `POST /api/reviews` - create review
-* `DELETE /api/reviews/:reviewId` - delete review
-* `PATCH /api/reviews/:reviewId` - edit review
+* `DELETE /api/reviews/:review_id` - delete review
+* `PATCH /api/reviews/:review_id` - edit review
 
 ### `likes`
 * `POST /api/likes` - like a film
-* `DELETE /api/likes/:likeId` - unlike a film
+* `DELETE /api/likes/:like_id` - unlike a film
 
 ### `ratings`
-* `GET /api/ratings/:ratingId` - returns rating
+* `GET /api/ratings/:rating_id` - returns rating
 * `POST /api/ratings` - new rating
-* `DELETE /api/ratings/:ratingId` - remove rating
-* `PATCH /api/ratings/:ratingId` - edit rating
+* `DELETE /api/ratings/:rating_id` - remove rating
+* `PATCH /api/ratings/:rating_id` - edit rating
 
 ### `logs`
 * `GET /api/logs` - returns relevant logs (filtered by `data`/`params`)
-* `GET /api/logs/:logId` - return specific log
+* `GET /api/logs/:log_id` - return specific log
 * `POST /api/logs` - log a film
-* `DELETE /api/logs/:logId` - remove a log
+* `DELETE /api/logs/:log_id` - remove a log
 
 ### `lists`
 * `GET /api/lists` - returns relevant lists (filtered by `data`/`params`)
-* `GET /api/lists/:listId` - return list
+* `GET /api/lists/:list_id` - return list
 * `POST /api/lists` - new list
-* `DELETE /api/lists/:listId` - remove list
-* `PATCH /api/lists/:listId` - edit list
+* `DELETE /api/lists/:list_id` - remove list
+* `PATCH /api/lists/:list_id` - edit list
