@@ -1,4 +1,5 @@
 # MVP List
+Cineboxd is a clone of the website Letterboxd, a social media site for movie lovers.
 
 **1. Hosting on Heroku (08/12/2022)**
 
