@@ -6,18 +6,18 @@
 | `year`            | integer       | not null, indexed              |
 | `length`          | string        | not null                       |
 | `director_id`     | integer       | not null, indexed, foreign key |
-| `actor_id`        | integer       | not null, indexed, foreign key |
 | `summary`         | string        | not null                       |
 | `genre`           | string        | not null, indexed              |
 | `avg_rating`      | integer       | not null                       |
 
 * index on `title`
 * index on `year`
-* index on `director_id` and `actor_id`
+* index on `director_id`
 * `has_many likes`
 * `has_many ratings`
 * `has_many reviews`
 * `has_many logs`
+* `has_many castings`
 
 ## `users`
 | **column name**   | **data type** | **details**               |
@@ -122,3 +122,26 @@
 * index `[:title, :user_id], unique: true`
 * index `user_id`
 * `belongs_to user`
+
+## `actors`
+
+| **column name** | **data type** | **details**           |
+|-----------------|---------------|-----------------------|
+| `id`            | integer       | not null, primary key |
+| `name`          | string        | not null, indexed     |
+
+* index `:name, unique: true`
+* index `id`
+* `has_many castings`
+
+## `castings`
+
+| **column name** | **data type** | **details**                    |
+|-----------------|---------------|--------------------------------|
+| `id`            | integer       | not null, primary key          |
+| `actor_id`      | integer       | not null, foreign key, indexed |
+| `film_id`       | integer       | not null, foreign key, indexed |
+
+* index on `[:actor_id, :film_id], unique: true`
+* `belongs_to actor`
+* `belongs_to film`
